@@ -15,3 +15,6 @@ Our group members are:
 
 ## Version Control
 Details on our version control can be found [here.](https://github.com/alozano7591/Capstone_2300/wiki/Version-Control)
+
+## Issue Tracker
+Issue tracker can be found in the "Issues" tab or by clicking [here](https://github.com/alozano7591/Capstone_2300/issues).
