@@ -14,4 +14,4 @@ Our group members are:
 - Elliot Stronge : estronge0011@conestogac.on.ca
 
 # Version Control
-Below is a link to an article that details the specifics of our version control solution.
+Details on our version control can be found [here.](https://github.com/alozano7591/Capstone_2300/wiki/Version-Control)
